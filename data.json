@@ -1,0 +1,2072 @@
+[
+    {
+        "Item code":1010221,
+        "name":"Шолдер тендер стэйк (бүтэн)",
+        "Cuts":"Alternative",
+        "Description":"Шолдер тендер",
+        "section":"Chuck",
+        "Percentage":"1.42%",
+        "jor":1,
+        "image":""
+    },
+    {
+        "Item code":1010321,
+        "name":"Чак тендер стэйк (бүтэн)",
+        "Cuts":"Alternative",
+        "Description":"Чак тендер",
+        "section":"Chuck",
+        "Percentage":"0.99%",
+        "jor":1,
+        "image":""
+    },
+    {
+        "Item code":1010421,
+        "name":"Вегас стрип стэйк",
+        "Cuts":"Alternative",
+        "Description":"Вегас ",
+        "section":"Chuck",
+        "Percentage":"0.29%",
+        "jor":1,
+        "image":""
+    },
+    {
+        "Item code":1010721,
+        "name":"Чак ролл стэйк (бүтэн)",
+        "Cuts":"Alternative",
+        "Description":"Чак Ролл",
+        "section":"Chuck",
+        "Percentage":"1.9%",
+        "jor":1,
+        "image":""
+    },
+    {
+        "Item code":1010821,
+        "name":"Хааны цул мах-1 кг",
+        "Cuts":"Whole meat",
+        "Description":"Хааны цул",
+        "section":"Chuck",
+        "Percentage":"2.5%",
+        "jor":1,
+        "image":""
+    },
+    {
+        "Item code":1011021,
+        "name":"Топ блэйд стэйк (жижиг)",
+        "Cuts":"Alternative",
+        "Description":"Топ блэйд",
+        "section":"Chuck",
+        "Percentage":"1.12%",
+        "jor":1,
+        "image":""
+    },
+    {
+        "Item code":1011425,
+        "name":"Хүзүүний махны бэлдэц",
+        "Cuts":"Whole meat",
+        "Description":"Хүзүүний мах",
+        "section":"Chuck",
+        "Percentage":"6.65%",
+        "jor":1,
+        "image":""
+    },
+    {
+        "Item code":1011825,
+        "name":"Сээрний нөмрөг мах бэлдэц",
+        "Cuts":"Whole meat",
+        "Description":"=#N\/A",
+        "section":"Sirloin",
+        "Percentage":"1.9%",
+        "jor":1,
+        "image":""
+    },
+    {
+        "Item code":1020521,
+        "name":"Өвчүүний цул мах",
+        "Cuts":"Whole meat",
+        "Description":"Өвчүүний мах",
+        "section":"Brisket",
+        "Percentage":"2.6%",
+        "jor":1,
+        "image":""
+    },
+    {
+        "Item code":1030221,
+        "name":"Чөмөгний яс \/тууш\/",
+        "Cuts":"Other",
+        "Description":"Чөмөгний яс",
+        "section":"Shank",
+        "Percentage":"1.24%",
+        "jor":1,
+        "image":""
+    },
+    {
+        "Item code":1030321,
+        "name":"Чөмөгний яс (цагираг)-1кг",
+        "Cuts":"Other",
+        "Description":"Чөмөгний яс",
+        "section":"Shank",
+        "Percentage":"0.57%",
+        "jor":1,
+        "image":""
+    },
+    {
+        "Item code":1030421,
+        "name":"Булууны толгой яс",
+        "Cuts":"Other",
+        "Description":"Булууны яс",
+        "section":"Shank",
+        "Percentage":"2.76%",
+        "jor":1,
+        "image":""
+    },
+    {
+        "Item code":1030821,
+        "name":"Оссо буко стэйк",
+        "Cuts":"Alternative",
+        "Description":"Оссо буко стейк",
+        "section":"Shank",
+        "Percentage":"0.2%",
+        "jor":1,
+        "image":""
+    },
+    {
+        "Item code":1031026,
+        "name":"Эрээн булчин бэлдэц",
+        "Cuts":"Whole meat",
+        "Description":"Эрээн булчин",
+        "section":"Shank",
+        "Percentage":"2.9%",
+        "jor":1,
+        "image":""
+    },
+    {
+        "Item code":1030121,
+        "name":"Тойг",
+        "Cuts":"Other",
+        "Description":"Тойг",
+        "section":"Round",
+        "Percentage":"0.62%",
+        "jor":1,
+        "image":""
+    },
+    {
+        "Item code":1040221,
+        "name":"Рибай  стэйк \/ясгүй,жижиглэсэн\/",
+        "Cuts":"Prime cut",
+        "Description":"Рибай \/ясгүй\/",
+        "section":"Rib",
+        "Percentage":"2.0%",
+        "jor":1,
+        "image":"images\\1040221.png"
+    },
+    {
+        "Item code":1040521,
+        "name":"Рибай стэйк \/ясгүй, бүтэн\/",
+        "Cuts":"Prime cut",
+        "Description":"Рибай \/ясгүй\/",
+        "section":"Rib",
+        "Percentage":"1.0%",
+        "jor":1,
+        "image":"images\\1040521.png"
+    },
+    {
+        "Item code":1040721,
+        "name":"Томахаук стэйк",
+        "Cuts":"Prime cut",
+        "Description":"Томахаук ",
+        "section":"Rib",
+        "Percentage":"1.0%",
+        "jor":1,
+        "image":""
+    },
+    {
+        "Item code":1041225,
+        "name":"Томахаук бэлдэц",
+        "Cuts":"Prime cut",
+        "Description":"Томахаук ",
+        "section":"Rib",
+        "Percentage":"0.36%",
+        "jor":1,
+        "image":""
+    },
+    {
+        "Item code":1041326,
+        "name":"Хавирганы бэлдэц",
+        "Cuts":"Other",
+        "Description":"Хавирга",
+        "section":"Rib",
+        "Percentage":"8.1%",
+        "jor":1,
+        "image":""
+    },
+    {
+        "Item code":1041425,
+        "name":"Рибай бэлдэц-\/ясгүй\/",
+        "Cuts":"Prime cut",
+        "Description":"Рибай бэлдэц",
+        "section":"Rib",
+        "Percentage":"2.53%",
+        "jor":1,
+        "image":""
+    },
+    {
+        "Item code":1042121,
+        "name":"Денвер стейк(бүтэн)",
+        "Cuts":"Alternative",
+        "Description":"Денвер стэйк",
+        "section":"Chuck",
+        "Percentage":"1.77%",
+        "jor":1,
+        "image":""
+    },
+    {
+        "Item code":1050121,
+        "name":"Скёрт стэйк",
+        "Cuts":"Alternative",
+        "Description":"Скёрт стэйк ",
+        "section":"Plate",
+        "Percentage":"1.72%",
+        "jor":1,
+        "image":""
+    },
+    {
+        "Item code":1050221,
+        "name":"Мачете стэйк ",
+        "Cuts":"Alternative",
+        "Description":"Мачете стэйк",
+        "section":"Plate",
+        "Percentage":"0.47%",
+        "jor":1,
+        "image":""
+    },
+    {
+        "Item code":1050425,
+        "name":"Өвчүүний хормойны бэлдэц",
+        "Cuts":"Whole meat",
+        "Description":"Өвчүүний хормой",
+        "section":"Plate",
+        "Percentage":"4.0%",
+        "jor":1,
+        "image":""
+    },
+    {
+        "Item code":1060725,
+        "name":"Стриплойн бэлдэц \/ясгүй\/ ",
+        "Cuts":"Prime cut",
+        "Description":"Стриплойн ",
+        "section":"Sirloin",
+        "Percentage":"1.77%",
+        "jor":1,
+        "image":""
+    },
+    {
+        "Item code":1070121,
+        "name":"Фланк стэйк",
+        "Cuts":"Alternative",
+        "Description":"Фланк",
+        "section":"Flank",
+        "Percentage":"0.65%",
+        "jor":1,
+        "image":""
+    },
+    {
+        "Item code":1080121,
+        "name":"Трай тип стэйк",
+        "Cuts":"Alternative",
+        "Description":"Трай тип стэйк",
+        "section":"Bottom sirloin",
+        "Percentage":"1.07%",
+        "jor":1,
+        "image":""
+    },
+    {
+        "Item code":1090121,
+        "name":"Гол махан стэйк \/бүтэн\/",
+        "Cuts":"Prime cut",
+        "Description":"Гол мах",
+        "section":"Tenderloin",
+        "Percentage":"1.08%",
+        "jor":1,
+        "image":""
+    },
+    {
+        "Item code":1100225,
+        "name":"Сирлойны бэлдэц",
+        "Cuts":"Alternative",
+        "Description":"Сирлойн",
+        "section":"Sirloin",
+        "Percentage":"1.56%",
+        "jor":1,
+        "image":""
+    },
+    {
+        "Item code":1110221,
+        "name":"Гуяны цул \/малгай мах\/",
+        "Cuts":"Whole meat",
+        "Description":"Гуяны цул",
+        "section":"Round",
+        "Percentage":"5.05%",
+        "jor":1,
+        "image":""
+    },
+    {
+        "Item code":1110525,
+        "name":"Гуя.цул \/тойг\/-бэлдэц",
+        "Cuts":"Whole meat",
+        "Description":"Гуяны цул",
+        "section":"Round",
+        "Percentage":"4.97%",
+        "jor":1,
+        "image":""
+    },
+    {
+        "Item code":1110921,
+        "name":"Гуяны цул махны бэлдэц (борви, нүд)",
+        "Cuts":"Whole meat",
+        "Description":"Гуяны цул",
+        "section":"Round",
+        "Percentage":"9.4%",
+        "jor":1,
+        "image":""
+    },
+    {
+        "Item code":1111221,
+        "name":"Хясаа стэйк",
+        "Cuts":"Alternative",
+        "Description":"Хясаа",
+        "section":"Round",
+        "Percentage":"0.12%",
+        "jor":1,
+        "image":""
+    },
+    {
+        "Item code":1130026,
+        "name":"Машиндсан махны бэлдэц-90\/10",
+        "Cuts":"Ground",
+        "Description":"Машиндсан мах",
+        "section":"Other",
+        "Percentage":"10.39%",
+        "jor":1,
+        "image":""
+    },
+    {
+        "Item code":1140726,
+        "name":"Цуйвангийн бэлдэц-80\/20",
+        "Cuts":"Sliced",
+        "Description":"Цуйван",
+        "section":"Other",
+        "Percentage":"2.85%",
+        "jor":1,
+        "image":""
+    },
+    {
+        "Item code":1150121,
+        "name":"Годон",
+        "Cuts":"Other",
+        "Description":"Годон",
+        "section":"Suul",
+        "Percentage":"0.58%",
+        "jor":1,
+        "image":""
+    },
+    {
+        "Item code":"Хаягдал",
+        "name":"Хаягдал",
+        "Cuts":"",
+        "Description":"",
+        "section":"Other",
+        "Percentage":"9.89%",
+        "jor":1,
+        "image":""
+    },
+    {
+        "Item code":1010121,
+        "name":"Топ блэйд стэйк (бүтэн)",
+        "Cuts":"Alternative",
+        "Description":"Топ блэйд",
+        "section":"Chuck",
+        "Percentage":"1.12%",
+        "jor":2,
+        "image":""
+    },
+    {
+        "Item code":1010221,
+        "name":"Шолдер тендер стэйк (бүтэн)",
+        "Cuts":"Alternative",
+        "Description":"Шолдер тендер",
+        "section":"Chuck",
+        "Percentage":"1.42%",
+        "jor":2,
+        "image":""
+    },
+    {
+        "Item code":1010321,
+        "name":"Чак тендер стэйк (бүтэн)",
+        "Cuts":"Alternative",
+        "Description":"Чак тендер",
+        "section":"Chuck",
+        "Percentage":"0.99%",
+        "jor":2,
+        "image":""
+    },
+    {
+        "Item code":1010421,
+        "name":"Вегас стрип стэйк",
+        "Cuts":"Alternative",
+        "Description":"Вегас ",
+        "section":"Chuck",
+        "Percentage":"0.29%",
+        "jor":2,
+        "image":""
+    },
+    {
+        "Item code":1010821,
+        "name":"Хааны цул мах-1 кг",
+        "Cuts":"Whole meat",
+        "Description":"Хааны цул",
+        "section":"Chuck",
+        "Percentage":"2.5%",
+        "jor":2,
+        "image":""
+    },
+    {
+        "Item code":1011221,
+        "name":"Чак ролл стэйк (жижиг)",
+        "Cuts":"Alternative",
+        "Description":"Чак Ролл",
+        "section":"Chuck",
+        "Percentage":"1.9%",
+        "jor":2,
+        "image":""
+    },
+    {
+        "Item code":1011425,
+        "name":"Хүзүүний махны бэлдэц",
+        "Cuts":"Whole meat",
+        "Description":"Хүзүүний мах",
+        "section":"Chuck",
+        "Percentage":"6.65%",
+        "jor":2,
+        "image":""
+    },
+    {
+        "Item code":1011825,
+        "name":"Сээрний нөмрөг мах бэлдэц",
+        "Cuts":"Whole meat",
+        "Description":"=#N\/A",
+        "section":"Sirloin",
+        "Percentage":"1.9%",
+        "jor":2,
+        "image":""
+    },
+    {
+        "Item code":1020521,
+        "name":"Өвчүүний цул мах",
+        "Cuts":"Whole meat",
+        "Description":"Өвчүүний мах",
+        "section":"Brisket",
+        "Percentage":"2.6%",
+        "jor":2,
+        "image":""
+    },
+    {
+        "Item code":1030221,
+        "name":"Чөмөгний яс \/тууш\/",
+        "Cuts":"Other",
+        "Description":"Чөмөгний яс",
+        "section":"Shank",
+        "Percentage":"1.24%",
+        "jor":2,
+        "image":""
+    },
+    {
+        "Item code":1030321,
+        "name":"Чөмөгний яс (цагираг)-1кг",
+        "Cuts":"Other",
+        "Description":"Чөмөгний яс",
+        "section":"Shank",
+        "Percentage":"0.57%",
+        "jor":2,
+        "image":""
+    },
+    {
+        "Item code":1030421,
+        "name":"Булууны толгой яс",
+        "Cuts":"Other",
+        "Description":"Булууны яс",
+        "section":"Shank",
+        "Percentage":"2.76%",
+        "jor":2,
+        "image":""
+    },
+    {
+        "Item code":1040221,
+        "name":"Рибай  стэйк \/ясгүй,жижиглэсэн\/",
+        "Cuts":"Prime cut",
+        "Description":"Рибай \/ясгүй\/",
+        "section":"Rib",
+        "Percentage":"2.0%",
+        "jor":2,
+        "image":"images\\1040221.png"
+    },
+    {
+        "Item code":1040721,
+        "name":"Томахаук стэйк",
+        "Cuts":"Prime cut",
+        "Description":"Томахаук ",
+        "section":"Rib",
+        "Percentage":"1.0%",
+        "jor":2,
+        "image":""
+    },
+    {
+        "Item code":1041225,
+        "name":"Томахаук бэлдэц",
+        "Cuts":"Prime cut",
+        "Description":"Томахаук ",
+        "section":"Rib",
+        "Percentage":"0.36%",
+        "jor":2,
+        "image":""
+    },
+    {
+        "Item code":1041326,
+        "name":"Хавирганы бэлдэц",
+        "Cuts":"Other",
+        "Description":"Хавирга",
+        "section":"Rib",
+        "Percentage":"3.6%",
+        "jor":2,
+        "image":""
+    },
+    {
+        "Item code":1041425,
+        "name":"Рибай бэлдэц-\/ясгүй\/",
+        "Cuts":"Prime cut",
+        "Description":"Рибай бэлдэц",
+        "section":"Rib",
+        "Percentage":"3.53%",
+        "jor":2,
+        "image":""
+    },
+    {
+        "Item code":1041817,
+        "name":"Өндөр хавирга-(2 ш, нойтон) задгай",
+        "Cuts":"Other",
+        "Description":"",
+        "section":"Rib",
+        "Percentage":"4.5%",
+        "jor":2,
+        "image":""
+    },
+    {
+        "Item code":1050121,
+        "name":"Скёрт стэйк",
+        "Cuts":"Alternative",
+        "Description":"Скёрт стэйк ",
+        "section":"Plate",
+        "Percentage":"1.72%",
+        "jor":2,
+        "image":""
+    },
+    {
+        "Item code":1050221,
+        "name":"Мачете стэйк ",
+        "Cuts":"Alternative",
+        "Description":"Мачете стэйк",
+        "section":"Plate",
+        "Percentage":"0.47%",
+        "jor":2,
+        "image":""
+    },
+    {
+        "Item code":1050425,
+        "name":"Өвчүүний хормойны бэлдэц",
+        "Cuts":"Whole meat",
+        "Description":"Өвчүүний хормой",
+        "section":"Plate",
+        "Percentage":"4.0%",
+        "jor":2,
+        "image":""
+    },
+    {
+        "Item code":1060421,
+        "name":"Т-бон стэйк ",
+        "Cuts":"Prime cut",
+        "Description":"T-бон ",
+        "section":"Shortloin",
+        "Percentage":"3.16%",
+        "jor":2,
+        "image":""
+    },
+    {
+        "Item code":1060521,
+        "name":"Клаб стэйк",
+        "Cuts":"Prime cut",
+        "Description":"Клаб стэйк",
+        "section":"Shortloin",
+        "Percentage":"1.66%",
+        "jor":2,
+        "image":""
+    },
+    {
+        "Item code":1070121,
+        "name":"Фланк стэйк",
+        "Cuts":"Alternative",
+        "Description":"Фланк",
+        "section":"Flank",
+        "Percentage":"0.65%",
+        "jor":2,
+        "image":""
+    },
+    {
+        "Item code":1111221,
+        "name":"Хясаа стэйк",
+        "Cuts":"Alternative",
+        "Description":"Хясаа",
+        "section":"Round",
+        "Percentage":"0.12%",
+        "jor":2,
+        "image":""
+    },
+    {
+        "Item code":1111615,
+        "name":"Гуяны цул (сүүжгүй,ясгүй, нойтон)",
+        "Cuts":"Whole meat",
+        "Description":"Гуяны цул",
+        "section":"Round",
+        "Percentage":"27.8%",
+        "jor":2,
+        "image":""
+    },
+    {
+        "Item code":1130026,
+        "name":"Машиндсан махны бэлдэц-90\/10",
+        "Cuts":"Ground",
+        "Description":"Машиндсан мах",
+        "section":"Other",
+        "Percentage":"10.39%",
+        "jor":2,
+        "image":""
+    },
+    {
+        "Item code":1140726,
+        "name":"Цуйвангийн бэлдэц-80\/20",
+        "Cuts":"Sliced",
+        "Description":"Цуйван",
+        "section":"Other",
+        "Percentage":"2.85%",
+        "jor":2,
+        "image":""
+    },
+    {
+        "Item code":1150121,
+        "name":"Годон",
+        "Cuts":"Other",
+        "Description":"Годон",
+        "section":"Suul",
+        "Percentage":"0.58%",
+        "jor":2,
+        "image":""
+    },
+    {
+        "Item code":"Хаягдал",
+        "name":"Хаягдал",
+        "Cuts":"",
+        "Description":"",
+        "section":"Other",
+        "Percentage":"7.67%",
+        "jor":2,
+        "image":""
+    },
+    {
+        "Item code":1010321,
+        "name":"Чак тендер стэйк (бүтэн)",
+        "Cuts":"Alternative",
+        "Description":"Чак тендер",
+        "section":"Chuck",
+        "Percentage":"0.99%",
+        "jor":3,
+        "image":""
+    },
+    {
+        "Item code":1010421,
+        "name":"Вегас стрип стэйк",
+        "Cuts":"Alternative",
+        "Description":"Вегас ",
+        "section":"Chuck",
+        "Percentage":"0.29%",
+        "jor":3,
+        "image":""
+    },
+    {
+        "Item code":1010821,
+        "name":"Хааны цул мах-1 кг",
+        "Cuts":"Whole meat",
+        "Description":"Хааны цул",
+        "section":"Chuck",
+        "Percentage":"2.5%",
+        "jor":3,
+        "image":""
+    },
+    {
+        "Item code":1011021,
+        "name":"Топ блэйд стэйк (жижиг)",
+        "Cuts":"Alternative",
+        "Description":"Топ блэйд",
+        "section":"Chuck",
+        "Percentage":"1.12%",
+        "jor":3,
+        "image":""
+    },
+    {
+        "Item code":1011121,
+        "name":"Шолдер тендер стэйк (жижиг)",
+        "Cuts":"Alternative",
+        "Description":"Шолдер тендер",
+        "section":"Chuck",
+        "Percentage":"1.42%",
+        "jor":3,
+        "image":""
+    },
+    {
+        "Item code":1011221,
+        "name":"Чак ролл стэйк (жижиг)",
+        "Cuts":"Alternative",
+        "Description":"Чак Ролл",
+        "section":"Chuck",
+        "Percentage":"1.9%",
+        "jor":3,
+        "image":""
+    },
+    {
+        "Item code":1011425,
+        "name":"Хүзүүний махны бэлдэц",
+        "Cuts":"Whole meat",
+        "Description":"Хүзүүний мах",
+        "section":"Chuck",
+        "Percentage":"6.65%",
+        "jor":3,
+        "image":""
+    },
+    {
+        "Item code":1011825,
+        "name":"Сээрний нөмрөг мах бэлдэц",
+        "Cuts":"Whole meat",
+        "Description":"=#N\/A",
+        "section":"Sirloin",
+        "Percentage":"1.9%",
+        "jor":3,
+        "image":""
+    },
+    {
+        "Item code":1020521,
+        "name":"Өвчүүний цул мах",
+        "Cuts":"Whole meat",
+        "Description":"Өвчүүний мах",
+        "section":"Brisket",
+        "Percentage":"2.6%",
+        "jor":3,
+        "image":""
+    },
+    {
+        "Item code":1200221,
+        "name":"Өвчүүний зорсон мах-хавтгай (70\/30-450 гр, вакуум) ",
+        "Cuts":"Sliced",
+        "Description":"=#N\/A",
+        "section":"Brisket",
+        "Percentage":"2.0%",
+        "jor":3,
+        "image":""
+    },
+    {
+        "Item code":1030221,
+        "name":"Чөмөгний яс \/тууш\/",
+        "Cuts":"Other",
+        "Description":"Чөмөгний яс",
+        "section":"Shank",
+        "Percentage":"1.24%",
+        "jor":3,
+        "image":""
+    },
+    {
+        "Item code":1030321,
+        "name":"Чөмөгний яс (цагираг)-1кг",
+        "Cuts":"Other",
+        "Description":"Чөмөгний яс",
+        "section":"Shank",
+        "Percentage":"0.57%",
+        "jor":3,
+        "image":""
+    },
+    {
+        "Item code":1030421,
+        "name":"Булууны толгой яс",
+        "Cuts":"Other",
+        "Description":"Булууны яс",
+        "section":"Shank",
+        "Percentage":"2.76%",
+        "jor":3,
+        "image":""
+    },
+    {
+        "Item code":1031026,
+        "name":"Эрээн булчин бэлдэц",
+        "Cuts":"Whole meat",
+        "Description":"Эрээн булчин",
+        "section":"Shank",
+        "Percentage":"3.1%",
+        "jor":3,
+        "image":""
+    },
+    {
+        "Item code":1030121,
+        "name":"Тойг",
+        "Cuts":"Other",
+        "Description":"Тойг",
+        "section":"Round",
+        "Percentage":"0.62%",
+        "jor":3,
+        "image":""
+    },
+    {
+        "Item code":1040221,
+        "name":"Рибай  стэйк \/ясгүй,жижиглэсэн\/",
+        "Cuts":"Prime cut",
+        "Description":"Рибай \/ясгүй\/",
+        "section":"Rib",
+        "Percentage":"2.0%",
+        "jor":3,
+        "image":"images\\1040221.png"
+    },
+    {
+        "Item code":1040721,
+        "name":"Томахаук стэйк",
+        "Cuts":"Prime cut",
+        "Description":"Томахаук ",
+        "section":"Rib",
+        "Percentage":"1.0%",
+        "jor":3,
+        "image":""
+    },
+    {
+        "Item code":1041225,
+        "name":"Томахаук бэлдэц",
+        "Cuts":"Prime cut",
+        "Description":"Томахаук ",
+        "section":"Rib",
+        "Percentage":"0.36%",
+        "jor":3,
+        "image":""
+    },
+    {
+        "Item code":1041326,
+        "name":"Хавирганы бэлдэц",
+        "Cuts":"Other",
+        "Description":"Хавирга",
+        "section":"Rib",
+        "Percentage":"8.1%",
+        "jor":3,
+        "image":""
+    },
+    {
+        "Item code":1041425,
+        "name":"Рибай бэлдэц-\/ясгүй\/",
+        "Cuts":"Prime cut",
+        "Description":"Рибай бэлдэц",
+        "section":"Rib",
+        "Percentage":"3.53%",
+        "jor":3,
+        "image":""
+    },
+    {
+        "Item code":1042121,
+        "name":"Денвер стейк(бүтэн)",
+        "Cuts":"Alternative",
+        "Description":"Денвер стэйк",
+        "section":"Chuck",
+        "Percentage":"1.77%",
+        "jor":3,
+        "image":""
+    },
+    {
+        "Item code":1050121,
+        "name":"Скёрт стэйк",
+        "Cuts":"Alternative",
+        "Description":"Скёрт стэйк ",
+        "section":"Plate",
+        "Percentage":"1.72%",
+        "jor":3,
+        "image":""
+    },
+    {
+        "Item code":1050221,
+        "name":"Мачете стэйк ",
+        "Cuts":"Alternative",
+        "Description":"Мачете стэйк",
+        "section":"Plate",
+        "Percentage":"0.47%",
+        "jor":3,
+        "image":""
+    },
+    {
+        "Item code":1050425,
+        "name":"Өвчүүний хормойны бэлдэц",
+        "Cuts":"Whole meat",
+        "Description":"Өвчүүний хормой",
+        "section":"Plate",
+        "Percentage":"4.0%",
+        "jor":3,
+        "image":""
+    },
+    {
+        "Item code":1060421,
+        "name":"Т-бон стэйк ",
+        "Cuts":"Prime cut",
+        "Description":"T-бон ",
+        "section":"Shortloin",
+        "Percentage":"3.16%",
+        "jor":3,
+        "image":""
+    },
+    {
+        "Item code":1060521,
+        "name":"Клаб стэйк",
+        "Cuts":"Prime cut",
+        "Description":"Клаб стэйк",
+        "section":"Shortloin",
+        "Percentage":"1.66%",
+        "jor":3,
+        "image":""
+    },
+    {
+        "Item code":1070121,
+        "name":"Фланк стэйк",
+        "Cuts":"Alternative",
+        "Description":"Фланк",
+        "section":"Flank",
+        "Percentage":"0.65%",
+        "jor":3,
+        "image":""
+    },
+    {
+        "Item code":1080121,
+        "name":"Трай тип стэйк",
+        "Cuts":"Alternative",
+        "Description":"Трай тип стэйк",
+        "section":"Bottom sirloin",
+        "Percentage":"1.07%",
+        "jor":3,
+        "image":""
+    },
+    {
+        "Item code":1100225,
+        "name":"Сирлойны бэлдэц",
+        "Cuts":"Alternative",
+        "Description":"Сирлойн",
+        "section":"Sirloin",
+        "Percentage":"1.56%",
+        "jor":3,
+        "image":""
+    },
+    {
+        "Item code":1110232,
+        "name":"Гуя.цул\/малгай\/-Wetaged",
+        "Cuts":"Whole meat",
+        "Description":"Гуяны цул",
+        "section":"Round",
+        "Percentage":"5.05%",
+        "jor":3,
+        "image":""
+    },
+    {
+        "Item code":1110525,
+        "name":"Гуя.цул \/тойг\/-бэлдэц",
+        "Cuts":"Whole meat",
+        "Description":"Гуяны цул",
+        "section":"Round",
+        "Percentage":"2.97%",
+        "jor":3,
+        "image":""
+    },
+    {
+        "Item code":1110921,
+        "name":"Гуяны цул махны бэлдэц (борви, нүд)",
+        "Cuts":"Whole meat",
+        "Description":"Гуяны цул",
+        "section":"Round",
+        "Percentage":"7.4%",
+        "jor":3,
+        "image":""
+    },
+    {
+        "Item code":1111221,
+        "name":"Хясаа стэйк",
+        "Cuts":"Alternative",
+        "Description":"Хясаа",
+        "section":"Round",
+        "Percentage":"0.12%",
+        "jor":3,
+        "image":""
+    },
+    {
+        "Item code":1130026,
+        "name":"Машиндсан махны бэлдэц-90\/10",
+        "Cuts":"Ground",
+        "Description":"Машиндсан мах",
+        "section":"Other",
+        "Percentage":"10.39%",
+        "jor":3,
+        "image":""
+    },
+    {
+        "Item code":1140726,
+        "name":"Цуйвангийн бэлдэц-80\/20",
+        "Cuts":"Sliced",
+        "Description":"Цуйван",
+        "section":"Other",
+        "Percentage":"2.85%",
+        "jor":3,
+        "image":""
+    },
+    {
+        "Item code":1150121,
+        "name":"Годон",
+        "Cuts":"Other",
+        "Description":"Годон",
+        "section":"Suul",
+        "Percentage":"0.58%",
+        "jor":3,
+        "image":""
+    },
+    {
+        "Item code":1250221,
+        "name":"Шорлогны мах-(12ш)",
+        "Cuts":"Cube cut",
+        "Description":"=#N\/A",
+        "section":"Other",
+        "Percentage":"2.0%",
+        "jor":3,
+        "image":""
+    },
+    {
+        "Item code":"Хаягдал",
+        "name":"Хаягдал",
+        "Cuts":"",
+        "Description":"",
+        "section":"Other",
+        "Percentage":"7.92%",
+        "jor":3,
+        "image":""
+    },
+    {
+        "Item code":1010321,
+        "name":"Чак тендер стэйк (бүтэн)",
+        "Cuts":"Alternative",
+        "Description":"Чак тендер",
+        "section":"Chuck",
+        "Percentage":"0.99%",
+        "jor":4,
+        "image":""
+    },
+    {
+        "Item code":1010421,
+        "name":"Вегас стрип стэйк",
+        "Cuts":"Alternative",
+        "Description":"Вегас ",
+        "section":"Chuck",
+        "Percentage":"0.29%",
+        "jor":4,
+        "image":""
+    },
+    {
+        "Item code":1010821,
+        "name":"Хааны цул мах-1 кг",
+        "Cuts":"Whole meat",
+        "Description":"Хааны цул",
+        "section":"Chuck",
+        "Percentage":"2.5%",
+        "jor":4,
+        "image":""
+    },
+    {
+        "Item code":1011021,
+        "name":"Топ блэйд стэйк (жижиг)",
+        "Cuts":"Alternative",
+        "Description":"Топ блэйд",
+        "section":"Chuck",
+        "Percentage":"1.12%",
+        "jor":4,
+        "image":""
+    },
+    {
+        "Item code":1011121,
+        "name":"Шолдер тендер стэйк (жижиг)",
+        "Cuts":"Alternative",
+        "Description":"Шолдер тендер",
+        "section":"Chuck",
+        "Percentage":"1.42%",
+        "jor":4,
+        "image":""
+    },
+    {
+        "Item code":1011221,
+        "name":"Чак ролл стэйк (жижиг)",
+        "Cuts":"Alternative",
+        "Description":"Чак Ролл",
+        "section":"Chuck",
+        "Percentage":"1.9%",
+        "jor":4,
+        "image":""
+    },
+    {
+        "Item code":1011425,
+        "name":"Хүзүүний махны бэлдэц",
+        "Cuts":"Whole meat",
+        "Description":"Хүзүүний мах",
+        "section":"Chuck",
+        "Percentage":"6.65%",
+        "jor":4,
+        "image":""
+    },
+    {
+        "Item code":1011825,
+        "name":"Сээрний нөмрөг мах бэлдэц",
+        "Cuts":"Whole meat",
+        "Description":"Whole meat",
+        "section":"Sirloin",
+        "Percentage":"1.9%",
+        "jor":4,
+        "image":""
+    },
+    {
+        "Item code":1020521,
+        "name":"Өвчүүний цул мах",
+        "Cuts":"Whole meat",
+        "Description":"Өвчүүний мах",
+        "section":"Brisket",
+        "Percentage":"2.6%",
+        "jor":4,
+        "image":""
+    },
+    {
+        "Item code":1030221,
+        "name":"Чөмөгний яс \/тууш\/",
+        "Cuts":"Other",
+        "Description":"Чөмөгний яс",
+        "section":"Shank",
+        "Percentage":"1.24%",
+        "jor":4,
+        "image":""
+    },
+    {
+        "Item code":1030321,
+        "name":"Чөмөгний яс (цагираг)-1кг",
+        "Cuts":"Other",
+        "Description":"Чөмөгний яс",
+        "section":"Shank",
+        "Percentage":"0.57%",
+        "jor":4,
+        "image":""
+    },
+    {
+        "Item code":1030421,
+        "name":"Булууны толгой яс",
+        "Cuts":"Other",
+        "Description":"Булууны яс",
+        "section":"Shank",
+        "Percentage":"2.76%",
+        "jor":4,
+        "image":""
+    },
+    {
+        "Item code":1040221,
+        "name":"Рибай  стэйк \/ясгүй,жижиглэсэн\/",
+        "Cuts":"Prime cut",
+        "Description":"Рибай \/ясгүй\/",
+        "section":"Rib",
+        "Percentage":"2.0%",
+        "jor":4,
+        "image":"images\\1040221.png"
+    },
+    {
+        "Item code":1040521,
+        "name":"Рибай стэйк \/ясгүй, бүтэн\/",
+        "Cuts":"Prime cut",
+        "Description":"Рибай \/ясгүй\/",
+        "section":"Rib",
+        "Percentage":"1.0%",
+        "jor":4,
+        "image":"images\\1040521.png"
+    },
+    {
+        "Item code":1040721,
+        "name":"Томахаук стэйк",
+        "Cuts":"Prime cut",
+        "Description":"Томахаук ",
+        "section":"Rib",
+        "Percentage":"1.0%",
+        "jor":4,
+        "image":""
+    },
+    {
+        "Item code":1041225,
+        "name":"Томахаук бэлдэц",
+        "Cuts":"Prime cut",
+        "Description":"Томахаук ",
+        "section":"Rib",
+        "Percentage":"0.36%",
+        "jor":4,
+        "image":""
+    },
+    {
+        "Item code":1041326,
+        "name":"Хавирганы бэлдэц",
+        "Cuts":"Other",
+        "Description":"Хавирга",
+        "section":"Rib",
+        "Percentage":"8.1%",
+        "jor":4,
+        "image":""
+    },
+    {
+        "Item code":1041425,
+        "name":"Рибай бэлдэц-\/ясгүй\/",
+        "Cuts":"Prime cut",
+        "Description":"Рибай бэлдэц",
+        "section":"Rib",
+        "Percentage":"2.53%",
+        "jor":4,
+        "image":""
+    },
+    {
+        "Item code":1050121,
+        "name":"Скёрт стэйк",
+        "Cuts":"Alternative",
+        "Description":"Скёрт стэйк ",
+        "section":"Plate",
+        "Percentage":"1.72%",
+        "jor":4,
+        "image":""
+    },
+    {
+        "Item code":1050221,
+        "name":"Мачете стэйк ",
+        "Cuts":"Alternative",
+        "Description":"Мачете стэйк",
+        "section":"Plate",
+        "Percentage":"0.47%",
+        "jor":4,
+        "image":""
+    },
+    {
+        "Item code":1050425,
+        "name":"Өвчүүний хормойны бэлдэц",
+        "Cuts":"Whole meat",
+        "Description":"Өвчүүний хормой",
+        "section":"Plate",
+        "Percentage":"4.0%",
+        "jor":4,
+        "image":""
+    },
+    {
+        "Item code":1060725,
+        "name":"Стриплойн бэлдэц \/ясгүй\/ ",
+        "Cuts":"Prime cut",
+        "Description":"Стриплойн ",
+        "section":"Sirloin",
+        "Percentage":"1.77%",
+        "jor":4,
+        "image":""
+    },
+    {
+        "Item code":1070121,
+        "name":"Фланк стэйк",
+        "Cuts":"Alternative",
+        "Description":"Фланк",
+        "section":"Flank",
+        "Percentage":"0.65%",
+        "jor":4,
+        "image":""
+    },
+    {
+        "Item code":1090121,
+        "name":"Гол махан стэйк \/бүтэн\/",
+        "Cuts":"Prime cut",
+        "Description":"Гол мах",
+        "section":"Tenderloin",
+        "Percentage":"1.08%",
+        "jor":4,
+        "image":""
+    },
+    {
+        "Item code":1111221,
+        "name":"Хясаа стэйк",
+        "Cuts":"Alternative",
+        "Description":"Хясаа",
+        "section":"Round",
+        "Percentage":"0.12%",
+        "jor":4,
+        "image":""
+    },
+    {
+        "Item code":1111615,
+        "name":"Гуяны цул (сүүжгүй,ясгүй, нойтон)",
+        "Cuts":"Whole meat",
+        "Description":"Гуяны цул",
+        "section":"Round",
+        "Percentage":"27.8%",
+        "jor":4,
+        "image":""
+    },
+    {
+        "Item code":1130026,
+        "name":"Машиндсан махны бэлдэц-90\/10",
+        "Cuts":"Ground",
+        "Description":"Машиндсан мах",
+        "section":"Other",
+        "Percentage":"10.39%",
+        "jor":4,
+        "image":""
+    },
+    {
+        "Item code":1140726,
+        "name":"Цуйвангийн бэлдэц-80\/20",
+        "Cuts":"Sliced",
+        "Description":"Цуйван",
+        "section":"Other",
+        "Percentage":"2.85%",
+        "jor":4,
+        "image":""
+    },
+    {
+        "Item code":1150121,
+        "name":"Годон",
+        "Cuts":"Other",
+        "Description":"Годон",
+        "section":"Suul",
+        "Percentage":"0.58%",
+        "jor":4,
+        "image":""
+    },
+    {
+        "Item code":"Хаягдал",
+        "name":"Хаягдал",
+        "Cuts":"",
+        "Description":"",
+        "section":"Other",
+        "Percentage":"9.63%",
+        "jor":4,
+        "image":""
+    },
+    {
+        "Item code":1010821,
+        "name":"Хааны цул мах-1 кг",
+        "Cuts":"Whole meat",
+        "Description":"Хааны цул",
+        "section":"Chuck",
+        "Percentage":"2.5%",
+        "jor":5,
+        "image":""
+    },
+    {
+        "Item code":1010921,
+        "name":"Хааны цул мах-2 кг",
+        "Cuts":"Whole meat",
+        "Description":"Хааны цул",
+        "section":"Chuck",
+        "Percentage":"3.82%",
+        "jor":5,
+        "image":""
+    },
+    {
+        "Item code":1011221,
+        "name":"Чак ролл стэйк (жижиг)",
+        "Cuts":"Alternative",
+        "Description":"Чак Ролл",
+        "section":"Chuck",
+        "Percentage":"1.9%",
+        "jor":5,
+        "image":""
+    },
+    {
+        "Item code":1011425,
+        "name":"Хүзүүний махны бэлдэц",
+        "Cuts":"Whole meat",
+        "Description":"Хүзүүний мах",
+        "section":"Chuck",
+        "Percentage":"6.65%",
+        "jor":5,
+        "image":""
+    },
+    {
+        "Item code":1011825,
+        "name":"Сээрний нөмрөг мах бэлдэц",
+        "Cuts":"Whole meat",
+        "Description":"=#N\/A",
+        "section":"Sirloin",
+        "Percentage":"1.9%",
+        "jor":5,
+        "image":""
+    },
+    {
+        "Item code":1020521,
+        "name":"Өвчүүний цул мах",
+        "Cuts":"Whole meat",
+        "Description":"Өвчүүний мах",
+        "section":"Brisket",
+        "Percentage":"2.6%",
+        "jor":5,
+        "image":""
+    },
+    {
+        "Item code":1030221,
+        "name":"Чөмөгний яс \/тууш\/",
+        "Cuts":"Other",
+        "Description":"Чөмөгний яс",
+        "section":"Shank",
+        "Percentage":"1.24%",
+        "jor":5,
+        "image":""
+    },
+    {
+        "Item code":1030321,
+        "name":"Чөмөгний яс (цагираг)-1кг",
+        "Cuts":"Other",
+        "Description":"Чөмөгний яс",
+        "section":"Shank",
+        "Percentage":"0.57%",
+        "jor":5,
+        "image":""
+    },
+    {
+        "Item code":1030421,
+        "name":"Булууны толгой яс",
+        "Cuts":"Other",
+        "Description":"Булууны яс",
+        "section":"Shank",
+        "Percentage":"2.76%",
+        "jor":5,
+        "image":""
+    },
+    {
+        "Item code":1040221,
+        "name":"Рибай  стэйк \/ясгүй,жижиглэсэн\/",
+        "Cuts":"Prime cut",
+        "Description":"Рибай \/ясгүй\/",
+        "section":"Rib",
+        "Percentage":"2.0%",
+        "jor":5,
+        "image":"images\\1040221.png"
+    },
+    {
+        "Item code":1040521,
+        "name":"Рибай стэйк \/ясгүй, бүтэн\/",
+        "Cuts":"Prime cut",
+        "Description":"Рибай \/ясгүй\/",
+        "section":"Rib",
+        "Percentage":"1.0%",
+        "jor":5,
+        "image":"images\\1040521.png"
+    },
+    {
+        "Item code":1040721,
+        "name":"Томахаук стэйк",
+        "Cuts":"Prime cut",
+        "Description":"Томахаук ",
+        "section":"Rib",
+        "Percentage":"1.0%",
+        "jor":5,
+        "image":""
+    },
+    {
+        "Item code":1041225,
+        "name":"Томахаук бэлдэц",
+        "Cuts":"Prime cut",
+        "Description":"Томахаук ",
+        "section":"Rib",
+        "Percentage":"0.36%",
+        "jor":5,
+        "image":""
+    },
+    {
+        "Item code":1041326,
+        "name":"Хавирганы бэлдэц",
+        "Cuts":"Other",
+        "Description":"Хавирга",
+        "section":"Rib",
+        "Percentage":"8.1%",
+        "jor":5,
+        "image":""
+    },
+    {
+        "Item code":1041425,
+        "name":"Рибай бэлдэц-\/ясгүй\/",
+        "Cuts":"Prime cut",
+        "Description":"Рибай бэлдэц",
+        "section":"Rib",
+        "Percentage":"2.53%",
+        "jor":5,
+        "image":""
+    },
+    {
+        "Item code":1050121,
+        "name":"Скёрт стэйк",
+        "Cuts":"Alternative",
+        "Description":"Скёрт стэйк ",
+        "section":"Plate",
+        "Percentage":"1.72%",
+        "jor":5,
+        "image":""
+    },
+    {
+        "Item code":1050221,
+        "name":"Мачете стэйк ",
+        "Cuts":"Alternative",
+        "Description":"Мачете стэйк",
+        "section":"Plate",
+        "Percentage":"0.47%",
+        "jor":5,
+        "image":""
+    },
+    {
+        "Item code":1050425,
+        "name":"Өвчүүний хормойны бэлдэц",
+        "Cuts":"Whole meat",
+        "Description":"Өвчүүний хормой",
+        "section":"Plate",
+        "Percentage":"4.0%",
+        "jor":5,
+        "image":""
+    },
+    {
+        "Item code":1060725,
+        "name":"Стриплойн бэлдэц \/ясгүй\/ ",
+        "Cuts":"Prime cut",
+        "Description":"Стриплойн ",
+        "section":"Sirloin",
+        "Percentage":"1.77%",
+        "jor":5,
+        "image":""
+    },
+    {
+        "Item code":1070121,
+        "name":"Фланк стэйк",
+        "Cuts":"Alternative",
+        "Description":"Фланк",
+        "section":"Flank",
+        "Percentage":"0.65%",
+        "jor":5,
+        "image":""
+    },
+    {
+        "Item code":1090121,
+        "name":"Гол махан стэйк \/бүтэн\/",
+        "Cuts":"Prime cut",
+        "Description":"Гол мах",
+        "section":"Tenderloin",
+        "Percentage":"1.08%",
+        "jor":5,
+        "image":""
+    },
+    {
+        "Item code":1111221,
+        "name":"Хясаа стэйк",
+        "Cuts":"Alternative",
+        "Description":"Хясаа",
+        "section":"Round",
+        "Percentage":"0.12%",
+        "jor":5,
+        "image":""
+    },
+    {
+        "Item code":1111615,
+        "name":"Гуяны цул (сүүжгүй,ясгүй, нойтон)",
+        "Cuts":"Whole meat",
+        "Description":"Гуяны цул",
+        "section":"Round",
+        "Percentage":"27.8%",
+        "jor":5,
+        "image":""
+    },
+    {
+        "Item code":1130026,
+        "name":"Машиндсан махны бэлдэц-90\/10",
+        "Cuts":"Ground",
+        "Description":"Машиндсан мах",
+        "section":"Other",
+        "Percentage":"10.39%",
+        "jor":5,
+        "image":""
+    },
+    {
+        "Item code":1140726,
+        "name":"Цуйвангийн бэлдэц-80\/20",
+        "Cuts":"Sliced",
+        "Description":"Цуйван",
+        "section":"Other",
+        "Percentage":"2.85%",
+        "jor":5,
+        "image":""
+    },
+    {
+        "Item code":1150121,
+        "name":"Годон",
+        "Cuts":"Other",
+        "Description":"Годон",
+        "section":"Suul",
+        "Percentage":"0.58%",
+        "jor":5,
+        "image":""
+    },
+    {
+        "Item code":"Хаягдал",
+        "name":"Хаягдал",
+        "Cuts":"",
+        "Description":"",
+        "section":"Other",
+        "Percentage":"9.63%",
+        "jor":5,
+        "image":""
+    },
+    {
+        "Item code":1010821,
+        "name":"Хааны цул мах-1 кг",
+        "Cuts":"Whole meat",
+        "Description":"Хааны цул",
+        "section":"Chuck",
+        "Percentage":"2.5%",
+        "jor":6,
+        "image":""
+    },
+    {
+        "Item code":1010921,
+        "name":"Хааны цул мах-2 кг",
+        "Cuts":"Whole meat",
+        "Description":"Хааны цул",
+        "section":"Chuck",
+        "Percentage":"3.82%",
+        "jor":6,
+        "image":""
+    },
+    {
+        "Item code":1011221,
+        "name":"Чак ролл стэйк (жижиг)",
+        "Cuts":"Alternative",
+        "Description":"Чак Ролл",
+        "section":"Chuck",
+        "Percentage":"1.9%",
+        "jor":6,
+        "image":""
+    },
+    {
+        "Item code":1011425,
+        "name":"Хүзүүний махны бэлдэц",
+        "Cuts":"Whole meat",
+        "Description":"Хүзүүний мах",
+        "section":"Chuck",
+        "Percentage":"6.65%",
+        "jor":6,
+        "image":""
+    },
+    {
+        "Item code":1011825,
+        "name":"Сээрний нөмрөг мах бэлдэц",
+        "Cuts":"Whole meat",
+        "Description":"=#N\/A",
+        "section":"Sirloin",
+        "Percentage":"1.9%",
+        "jor":6,
+        "image":""
+    },
+    {
+        "Item code":1020521,
+        "name":"Өвчүүний цул мах",
+        "Cuts":"Whole meat",
+        "Description":"Өвчүүний мах",
+        "section":"Brisket",
+        "Percentage":"2.6%",
+        "jor":6,
+        "image":""
+    },
+    {
+        "Item code":1030221,
+        "name":"Чөмөгний яс \/тууш\/",
+        "Cuts":"Other",
+        "Description":"Чөмөгний яс",
+        "section":"Shank",
+        "Percentage":"1.24%",
+        "jor":6,
+        "image":""
+    },
+    {
+        "Item code":1030321,
+        "name":"Чөмөгний яс (цагираг)-1кг",
+        "Cuts":"Other",
+        "Description":"Чөмөгний яс",
+        "section":"Shank",
+        "Percentage":"0.57%",
+        "jor":6,
+        "image":""
+    },
+    {
+        "Item code":1030421,
+        "name":"Булууны толгой яс",
+        "Cuts":"Other",
+        "Description":"Булууны яс",
+        "section":"Shank",
+        "Percentage":"2.76%",
+        "jor":6,
+        "image":""
+    },
+    {
+        "Item code":1040221,
+        "name":"Рибай  стэйк \/ясгүй,жижиглэсэн\/",
+        "Cuts":"Prime cut",
+        "Description":"Рибай \/ясгүй\/",
+        "section":"Rib",
+        "Percentage":"2.0%",
+        "jor":6,
+        "image":"images\\1040221.png"
+    },
+    {
+        "Item code":1040721,
+        "name":"Томахаук стэйк",
+        "Cuts":"Prime cut",
+        "Description":"Томахаук ",
+        "section":"Rib",
+        "Percentage":"1.0%",
+        "jor":6,
+        "image":""
+    },
+    {
+        "Item code":1041225,
+        "name":"Томахаук бэлдэц",
+        "Cuts":"Prime cut",
+        "Description":"Томахаук ",
+        "section":"Rib",
+        "Percentage":"0.36%",
+        "jor":6,
+        "image":""
+    },
+    {
+        "Item code":1041326,
+        "name":"Хавирганы бэлдэц",
+        "Cuts":"Other",
+        "Description":"Хавирга",
+        "section":"Rib",
+        "Percentage":"3.6%",
+        "jor":6,
+        "image":""
+    },
+    {
+        "Item code":1041425,
+        "name":"Рибай бэлдэц-\/ясгүй\/",
+        "Cuts":"Prime cut",
+        "Description":"Рибай бэлдэц",
+        "section":"Rib",
+        "Percentage":"3.53%",
+        "jor":6,
+        "image":""
+    },
+    {
+        "Item code":1041817,
+        "name":"Өндөр хавирга-(2 ш, нойтон) задгай",
+        "Cuts":"Other",
+        "Description":"",
+        "section":"Rib",
+        "Percentage":"4.5%",
+        "jor":6,
+        "image":""
+    },
+    {
+        "Item code":1050121,
+        "name":"Скёрт стэйк",
+        "Cuts":"Alternative",
+        "Description":"Скёрт стэйк ",
+        "section":"Plate",
+        "Percentage":"1.72%",
+        "jor":6,
+        "image":""
+    },
+    {
+        "Item code":1050221,
+        "name":"Мачете стэйк ",
+        "Cuts":"Alternative",
+        "Description":"Мачете стэйк",
+        "section":"Plate",
+        "Percentage":"0.47%",
+        "jor":6,
+        "image":""
+    },
+    {
+        "Item code":1050425,
+        "name":"Өвчүүний хормойны бэлдэц",
+        "Cuts":"Whole meat",
+        "Description":"Өвчүүний хормой",
+        "section":"Plate",
+        "Percentage":"4.0%",
+        "jor":6,
+        "image":""
+    },
+    {
+        "Item code":1060421,
+        "name":"Т-бон стэйк ",
+        "Cuts":"Prime cut",
+        "Description":"T-бон ",
+        "section":"Shortloin",
+        "Percentage":"3.16%",
+        "jor":6,
+        "image":""
+    },
+    {
+        "Item code":1060521,
+        "name":"Клаб стэйк",
+        "Cuts":"Prime cut",
+        "Description":"Клаб стэйк",
+        "section":"Shortloin",
+        "Percentage":"1.66%",
+        "jor":6,
+        "image":""
+    },
+    {
+        "Item code":1070121,
+        "name":"Фланк стэйк",
+        "Cuts":"Alternative",
+        "Description":"Фланк",
+        "section":"Flank",
+        "Percentage":"0.65%",
+        "jor":6,
+        "image":""
+    },
+    {
+        "Item code":1111221,
+        "name":"Хясаа стэйк",
+        "Cuts":"Alternative",
+        "Description":"Хясаа",
+        "section":"Round",
+        "Percentage":"0.12%",
+        "jor":6,
+        "image":""
+    },
+    {
+        "Item code":1111615,
+        "name":"Гуяны цул (сүүжгүй,ясгүй, нойтон)",
+        "Cuts":"Whole meat",
+        "Description":"Гуяны цул",
+        "section":"Round",
+        "Percentage":"27.8%",
+        "jor":6,
+        "image":""
+    },
+    {
+        "Item code":1130026,
+        "name":"Машиндсан махны бэлдэц-90\/10",
+        "Cuts":"Ground",
+        "Description":"Машиндсан мах",
+        "section":"Other",
+        "Percentage":"10.39%",
+        "jor":6,
+        "image":""
+    },
+    {
+        "Item code":1140726,
+        "name":"Цуйвангийн бэлдэц-80\/20",
+        "Cuts":"Sliced",
+        "Description":"Цуйван",
+        "section":"Other",
+        "Percentage":"2.85%",
+        "jor":6,
+        "image":""
+    },
+    {
+        "Item code":1150121,
+        "name":"Годон",
+        "Cuts":"Other",
+        "Description":"Годон",
+        "section":"Suul",
+        "Percentage":"0.58%",
+        "jor":6,
+        "image":""
+    },
+    {
+        "Item code":"Хаягдал",
+        "name":"Хаягдал",
+        "Cuts":"",
+        "Description":"",
+        "section":"Other",
+        "Percentage":"7.67%",
+        "jor":6,
+        "image":""
+    },
+    {
+        "Item code":1011425,
+        "name":"Хүзүүний махны бэлдэц",
+        "Cuts":"Whole meat",
+        "Description":"Хүзүүний мах",
+        "section":"Chuck",
+        "Percentage":"6.45%",
+        "jor":7,
+        "image":""
+    },
+    {
+        "Item code":"1012121",
+        "name":"1012121",
+        "Cuts":"",
+        "Description":"",
+        "section":"",
+        "Percentage":"12.8%",
+        "jor":7,
+        "image":""
+    },
+    {
+        "Item code":1031026,
+        "name":"Эрээн булчин бэлдэц",
+        "Cuts":"Whole meat",
+        "Description":"Эрээн булчин",
+        "section":"Shank",
+        "Percentage":"4.83%",
+        "jor":7,
+        "image":""
+    },
+    {
+        "Item code":1030121,
+        "name":"Тойг",
+        "Cuts":"Other",
+        "Description":"Тойг",
+        "section":"Round",
+        "Percentage":"0.57%",
+        "jor":7,
+        "image":""
+    },
+    {
+        "Item code":1041525,
+        "name":"Рибай бэлдэц-\/ястай\/",
+        "Cuts":"Prime cut",
+        "Description":"Рибай бэлдэц",
+        "section":"Rib",
+        "Percentage":"8.67%",
+        "jor":7,
+        "image":""
+    },
+    {
+        "Item code":1050221,
+        "name":"Мачете стэйк ",
+        "Cuts":"Alternative",
+        "Description":"Мачете стэйк",
+        "section":"Plate",
+        "Percentage":"0.47%",
+        "jor":7,
+        "image":""
+    },
+    {
+        "Item code":1060825,
+        "name":"Шорт лойн бэлдэц",
+        "Cuts":"Prime cut",
+        "Description":"Шортлойн бэлдэц",
+        "section":"Shortloin",
+        "Percentage":"4.18%",
+        "jor":7,
+        "image":""
+    },
+    {
+        "Item code":"1111821",
+        "name":"1111821",
+        "Cuts":"",
+        "Description":"",
+        "section":"",
+        "Percentage":"19.07%",
+        "jor":7,
+        "image":""
+    },
+    {
+        "Item code":"1270121",
+        "name":"1270121",
+        "Cuts":"",
+        "Description":"",
+        "section":"",
+        "Percentage":"15.72%",
+        "jor":7,
+        "image":""
+    },
+    {
+        "Item code":"1270221",
+        "name":"1270221",
+        "Cuts":"",
+        "Description":"",
+        "section":"",
+        "Percentage":"5.18%",
+        "jor":7,
+        "image":""
+    },
+    {
+        "Item code":"1270321",
+        "name":"1270321",
+        "Cuts":"",
+        "Description":"",
+        "section":"",
+        "Percentage":"1.53%",
+        "jor":7,
+        "image":""
+    },
+    {
+        "Item code":"1270421",
+        "name":"1270421",
+        "Cuts":"",
+        "Description":"",
+        "section":"",
+        "Percentage":"9.86%",
+        "jor":7,
+        "image":""
+    },
+    {
+        "Item code":"1270521",
+        "name":"1270521",
+        "Cuts":"",
+        "Description":"",
+        "section":"",
+        "Percentage":"4.93%",
+        "jor":7,
+        "image":""
+    },
+    {
+        "Item code":"1270621",
+        "name":"1270621",
+        "Cuts":"",
+        "Description":"",
+        "section":"",
+        "Percentage":"1.76%",
+        "jor":7,
+        "image":""
+    },
+    {
+        "Item code":"1270721",
+        "name":"1270721",
+        "Cuts":"",
+        "Description":"",
+        "section":"",
+        "Percentage":"3.55%",
+        "jor":7,
+        "image":""
+    },
+    {
+        "Item code":"Өвдөл цөвдөл (бэлдэц)",
+        "name":"Өвдөл цөвдөл (бэлдэц)",
+        "Cuts":"",
+        "Description":"",
+        "section":"Other",
+        "Percentage":"0.42%",
+        "jor":7,
+        "image":""
+    },
+    {
+        "Item code":1000117,
+        "name":"Үхрийн гулууз (бүтэн)",
+        "Cuts":"Other",
+        "Description":"=#N\/A",
+        "section":"Whole cattle",
+        "Percentage":"100%",
+        "jor":8,
+        "image":""
+    }
+]
